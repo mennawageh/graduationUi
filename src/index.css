@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+   --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-heading: "Lora", serif;
+
+  --color-primary: #2064DB;
+  --color-secondary: #8EB1EE;
+  --color-secondary-ob: #8EB1EE;
+  --color-background: #07152D;
+  --color-surface: #1B53B5;
+  --color-bg-card:#0A1F44;
+  --color-baseic:#437DE3;
+  --color-text: #F3F5F7;
+  --color-text-secondary: #10306A;
+  --color-success: #00DD75;
+  --color-success-dark: #008F4C;
+  --color-error: #D00416;
+  --color-error-light: #FB3748;
+  --color-warning: #C87700;
+  --color-yellow: #FFDB43;
+  --color-white: #FFFFFF;
+  
+  
+}
+:root{
+  
+  --color-primary: #2064DB;
+  --color-secondary: #8EB1EE;
+  --color-secondary-ob: #8eb1ee66;
+  --color-background: #07152D;
+  --color-bg-card:#0A1F44;
+  --color-surface: #1B53B5;
+  --color-baseic:#437DE3;
+  --color-text: #F3F5F7;
+  --color-text-secondary: #10306A;
+  --color-success: #00DD75;
+  --color-success-dark: #008F4C;
+  --color-error: #D00416;
+  --color-error-light: #FB3748;
+  --color-warning: #C87700;
+  --color-yellow: #FFDB43;
+  --color-white: #FFFFFF;
+ 
+  
+}
+*{
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  
+  
+}
+body{
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+
+}

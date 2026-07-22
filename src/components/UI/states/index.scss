@@ -1,0 +1,19 @@
+$greenbg:#008F4C;
+$redbg:#D00416;
+$yellowbg : #C87700;
+$bluebg:#2064DB;
+
+@mixin statecolor($name, $bgcolor){
+    .#{$name}{
+        border-radius: 30px;
+        background-color: $bgcolor;
+         width:fit-content;
+         font-size: small;
+         padding: 0.3rem;
+      
+    }
+}
+@include statecolor("green",$greenbg);
+@include statecolor("blue",$bluebg);
+@include statecolor("red",$redbg);
+@include statecolor("yellow",$yellowbg);

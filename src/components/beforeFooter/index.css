@@ -1,0 +1,6 @@
+ .footer{
+    background-color: var(--color-secondary);
+    background-image: url("../../assets/Frame.svg");
+   background-repeat: no-repeat;
+   background-size: cover;
+ }
